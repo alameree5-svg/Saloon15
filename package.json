@@ -1,0 +1,15 @@
+{
+  "name": "salon15-server",
+  "version": "1.2.1",
+  "description": "Salon 15 for Men - Express + SQLite backend with Arabic frontend (merged v2 + admin fix)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
